@@ -1,21 +1,22 @@
 <div align="center">
 
-<img src="assets/syntx-banner.svg" width="100%" alt="Syntx — Full-Stack Developer" />
+<img src="assets/syntx-banner.svg" width="100%" alt="SYNTX — Full-Stack Developer · Founder of VibeTwist" />
 
 <br/>
 
 **Full-Stack Developer · Founder of VibeTwist**
 
-Building digital products with care for engineering, design, and the details that make software feel great.
+I build digital products from the first idea to a working experience — combining engineering, product thinking and thoughtful design.
+
+<br/>
+
+<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/VIBETWIST-Visit%20website-0B2730?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="VibeTwist website" /></a>
+<a href="https://t.me/vibetwist"><img src="https://img.shields.io/badge/TELEGRAM-Channel-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram channel" /></a>
+<a href="https://t.me/vibetwistbot"><img src="https://img.shields.io/badge/TELEGRAM-Bot-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram bot" /></a>
 
 <br/><br/>
 
-<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/VIBETWIST-Visit%20website-102B2B?style=for-the-badge&logo=googlechrome&logoColor=5EEAD4" alt="Visit VibeTwist" /></a>
-<a href="https://github.com/Syntxwl?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Explore%20projects-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories" /></a>
-
-<br/><br/>
-
-[About](#about) · [Featured project](#featured-project) · [Stack](#technology-stack) · [GitHub](#github) · [Contact](#connect)
+[About](#about) · [Featured project](#featured-project) · [Tech stack](#technology-stack) · [VibeTwist community](#vibetwist-community) · [Contact](#connect)
 
 </div>
 
@@ -25,12 +26,15 @@ Building digital products with care for engineering, design, and the details tha
 
 I'm **Syntx**, a full-stack developer and the founder of **VibeTwist**.
 
-I enjoy turning ideas into real products through engineering, design, and experimentation. I care about clean interfaces, thoughtful details, reliable foundations, and the complete journey from concept to deployment.
+I work independently on digital products, web applications and user experiences. I enjoy taking an idea through planning, interface design, implementation, testing and release.
 
-- Currently building **[VibeTwist](https://vibetwist.ru)**.
-- Exploring full-stack engineering and product development.
-- Interested in responsive interfaces, application architecture, and performance.
-- Always learning, testing ideas, and building.
+My focus:
+
+- Building and improving **[VibeTwist](https://vibetwist.ru)**.
+- Full-stack web development and product engineering.
+- Clean interfaces, responsive experiences and interaction design.
+- Reliable application architecture and performance.
+- Learning through experimentation and shipping real projects.
 
 ---
 
@@ -39,12 +43,12 @@ I enjoy turning ideas into real products through engineering, design, and experi
 <div align="center">
 
 <a href="https://vibetwist.ru">
-  <img src="assets/vibetwist-card.svg" width="100%" alt="VibeTwist social platform" />
+  <img src="assets/vibetwist-card.svg" width="100%" alt="VibeTwist — social platform" />
 </a>
 
-**A social platform focused on sharing content and connecting people.**
+**VibeTwist** is a social platform focused on sharing content and connecting people.
 
-<a href="https://vibetwist.ru">Visit VibeTwist ↗</a>
+<a href="https://vibetwist.ru">Visit website ↗</a>
 
 </div>
 
@@ -70,22 +74,20 @@ I enjoy turning ideas into real products through engineering, design, and experi
 
 ---
 
-## GitHub
+## VibeTwist community
 
 <div align="center">
 
-<a href="https://github.com/Syntxwl">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Syntxwl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=60A5FA&text_color=C9D1D9&ring_color=7DD3FC" alt="Syntx GitHub statistics" />
+<a href="https://t.me/vibetwist">
+  <img src="https://img.shields.io/badge/Telegram%20Channel-@vibetwist-111827?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram channel" />
 </a>
-<a href="https://github.com/Syntxwl">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syntxwl&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9" alt="Most used programming languages" />
+<a href="https://t.me/vibetwistbot">
+  <img src="https://img.shields.io/badge/Telegram%20Bot-@vibetwistbot-111827?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram bot" />
 </a>
 
 <br/>
 
-<a href="https://github.com/Syntxwl">
-  <img src="https://streak-stats.demolab.com?user=Syntxwl&theme=transparent&hide_border=true&ring=7DD3FC&fire=60A5FA&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
-</a>
+Follow project updates in the channel or interact with the VibeTwist bot.
 
 </div>
 
@@ -95,11 +97,11 @@ I enjoy turning ideas into real products through engineering, design, and experi
 
 | Area | Focus |
 |:--|:--|
-| Product engineering | Building and improving VibeTwist |
-| Frontend | React, TypeScript, responsive interfaces |
-| Backend | Supabase, PostgreSQL, application architecture |
-| UI/UX | Clear interaction patterns and polished details |
-| Performance | Reliable and efficient web experiences |
+| VibeTwist | Product development and platform improvements |
+| Frontend | React, TypeScript and responsive interfaces |
+| Backend | Supabase, PostgreSQL and application architecture |
+| UI/UX | Clear flows, interaction design and visual polish |
+| Engineering | Performance, reliability and continuous learning |
 
 ---
 
@@ -107,11 +109,13 @@ I enjoy turning ideas into real products through engineering, design, and experi
 
 <div align="center">
 
-<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/Website-vibetwist.ru-102B2B?style=for-the-badge&logo=googlechrome&logoColor=5EEAD4" alt="VibeTwist website" /></a>
-<a href="https://github.com/Syntxwl"><img src="https://img.shields.io/badge/GitHub-Syntxwl-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/Website-vibetwist.ru-0B2730?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Website" /></a>
+<a href="https://github.com/Syntxwl"><img src="https://img.shields.io/badge/GitHub-Syntxwl-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://t.me/vibetwist"><img src="https://img.shields.io/badge/Telegram-Channel-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="Telegram channel" /></a>
+<a href="https://t.me/vibetwistbot"><img src="https://img.shields.io/badge/Telegram-Bot-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="Telegram bot" /></a>
 
 <br/><br/>
 
-*Building things that matter.*
+*Building VibeTwist — one thoughtful release at a time.*
 
 </div>
