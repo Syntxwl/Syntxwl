@@ -4,118 +4,98 @@
 
 <br/>
 
-**Full-Stack Developer · Founder of VibeTwist**
+**I build web products with a focus on clean interfaces, reliable architecture and thoughtful user experience.**
 
-I build digital products from the first idea to a working experience — combining engineering, product thinking and thoughtful design.
+<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/WEBSITE-vibetwist.ru-111827?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="VibeTwist website" /></a>
+<a href="https://t.me/vibetwist"><img src="https://img.shields.io/badge/TELEGRAM-@vibetwist-111827?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram channel" /></a>
+<a href="https://t.me/vibetwistbot"><img src="https://img.shields.io/badge/BOT-@vibetwistbot-111827?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram bot" /></a>
+
+</div>
+
+---
+
+## 01 / ABOUT
+
+I'm a developer and product builder. I create modern web services, mobile experiences and digital platforms — from idea to production.
+
+- Founder and developer of **[VibeTwist](https://vibetwist.ru)**.
+- Focused on frontend, backend and product engineering.
+- Interested in clean UI, reliable architecture and performance.
+- Always experimenting, learning and improving.
+
+---
+
+## 02 / FEATURED PROJECT
+
+<table>
+<tr>
+<td width="64">
+<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/V-111827?style=for-the-badge&logoColor=white" alt="VibeTwist"/></a>
+</td>
+<td>
+<strong><a href="https://vibetwist.ru">VibeTwist</a></strong><br/>
+A next-generation social short-video platform.
+</td>
+<td align="right">
+<a href="https://vibetwist.ru">vibetwist.ru ↗</a>
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / TECH STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,vite,supabase,postgres,nodejs,vercel,git,github,vscode,figma&theme=dark" alt="React, TypeScript, JavaScript, Vite, Supabase, PostgreSQL, Node.js, Vercel, Git, GitHub, VS Code and Figma" />
+
+</div>
+
+---
+
+## 04 / SELECTED WORK
+
+<table>
+<tr>
+<td width="50%">
+<strong><a href="https://vibetwist.ru">VibeTwist ↗</a></strong><br/>
+<sub>Social short-video platform</sub>
+</td>
+</tr>
+</table>
+
+---
+
+## 05 / CONNECT
+
+<table>
+<tr>
+<td width="50%">
+<strong>◉ Website</strong><br/>
+<a href="https://vibetwist.ru">vibetwist.ru ↗</a>
+</td>
+<td width="50%">
+<strong>⌘ GitHub</strong><br/>
+<a href="https://github.com/Syntxwl">github.com/Syntxwl ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<strong>➤ Telegram channel</strong><br/>
+<a href="https://t.me/vibetwist">t.me/vibetwist ↗</a>
+</td>
+<td width="50%">
+<strong>✳ Telegram bot</strong><br/>
+<a href="https://t.me/vibetwistbot">t.me/vibetwistbot ↗</a>
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 <br/>
 
-<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/VIBETWIST-Visit%20website-0B2730?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="VibeTwist website" /></a>
-<a href="https://t.me/vibetwist"><img src="https://img.shields.io/badge/TELEGRAM-Channel-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram channel" /></a>
-<a href="https://t.me/vibetwistbot"><img src="https://img.shields.io/badge/TELEGRAM-Bot-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram bot" /></a>
-
-<br/><br/>
-
-[About](#about) · [Featured project](#featured-project) · [Tech stack](#technology-stack) · [VibeTwist community](#vibetwist-community) · [Contact](#connect)
-
-</div>
-
----
-
-## About
-
-I'm **Syntx**, a full-stack developer and the founder of **VibeTwist**.
-
-I work independently on digital products, web applications and user experiences. I enjoy taking an idea through planning, interface design, implementation, testing and release.
-
-My focus:
-
-- Building and improving **[VibeTwist](https://vibetwist.ru)**.
-- Full-stack web development and product engineering.
-- Clean interfaces, responsive experiences and interaction design.
-- Reliable application architecture and performance.
-- Learning through experimentation and shipping real projects.
-
----
-
-## Featured project
-
-<div align="center">
-
-<a href="https://vibetwist.ru">
-  <img src="assets/vibetwist-card.svg" width="100%" alt="VibeTwist — social platform" />
-</a>
-
-**VibeTwist** is a social platform focused on sharing content and connecting people.
-
-<a href="https://vibetwist.ru">Visit website ↗</a>
-
-</div>
-
----
-
-## Technology stack
-
-<div align="center">
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,vite,html,css&theme=dark" alt="React, TypeScript, JavaScript, Vite, HTML and CSS" />
-
-**BACKEND & INFRASTRUCTURE**
-
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,vercel&theme=dark" alt="Node.js, Supabase, PostgreSQL and Vercel" />
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code and Figma" />
-
-</div>
-
----
-
-## VibeTwist community
-
-<div align="center">
-
-<a href="https://t.me/vibetwist">
-  <img src="https://img.shields.io/badge/Telegram%20Channel-@vibetwist-111827?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram channel" />
-</a>
-<a href="https://t.me/vibetwistbot">
-  <img src="https://img.shields.io/badge/Telegram%20Bot-@vibetwistbot-111827?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="VibeTwist Telegram bot" />
-</a>
-
-<br/>
-
-Follow project updates in the channel or interact with the VibeTwist bot.
-
-</div>
-
----
-
-## Current focus
-
-| Area | Focus |
-|:--|:--|
-| VibeTwist | Product development and platform improvements |
-| Frontend | React, TypeScript and responsive interfaces |
-| Backend | Supabase, PostgreSQL and application architecture |
-| UI/UX | Clear flows, interaction design and visual polish |
-| Engineering | Performance, reliability and continuous learning |
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="https://vibetwist.ru"><img src="https://img.shields.io/badge/Website-vibetwist.ru-0B2730?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Website" /></a>
-<a href="https://github.com/Syntxwl"><img src="https://img.shields.io/badge/GitHub-Syntxwl-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://t.me/vibetwist"><img src="https://img.shields.io/badge/Telegram-Channel-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="Telegram channel" /></a>
-<a href="https://t.me/vibetwistbot"><img src="https://img.shields.io/badge/Telegram-Bot-102A43?style=for-the-badge&logo=telegram&logoColor=7DD3FC" alt="Telegram bot" /></a>
-
-<br/><br/>
-
-*Building VibeTwist — one thoughtful release at a time.*
+DESIGN  ·  ENGINEERING  ·  EXPERIMENTATION
 
 </div>
