@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">VibeTwist — Social platform</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#07111A"/><stop offset=".55" stop-color="#102B2B"/><stop offset="1" stop-color="#101827"/></linearGradient>
+ <linearGradient id="accent" x1="70" y1="50" x2="1000" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#CBD5E1" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<circle cx="1000" cy="150" r="125" stroke="url(#accent)" stroke-opacity=".28"/><circle cx="1000" cy="150" r="88" stroke="url(#accent)" stroke-opacity=".5"/>
+<path d="M958 150H1042M1000 108V192" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><circle cx="1000" cy="150" r="8" fill="#5EEAD4"/>
+<text x="72" y="115" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-2">VibeTwist</text>
+<text x="76" y="164" fill="#C5D6E5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">A social platform for sharing and connection.</text>
+<rect x="76" y="205" width="128" height="34" rx="17" fill="#0F766E" fill-opacity=".25" stroke="#5EEAD4" stroke-opacity=".55"/>
+<text x="140" y="227" text-anchor="middle" fill="#99F6E4" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1">LIVE PROJECT</text>
+</svg>
