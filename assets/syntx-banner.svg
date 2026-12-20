@@ -1,0 +1,24 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/><stop offset=".55" stop-color="#101827"/><stop offset="1" stop-color="#07111B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="80" x2="820" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/><stop offset=".52" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(450 180 -210 525 930 30)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".24"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" stroke="#94A3B8" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/><rect width="1200" height="360" rx="24" fill="url(#glow)"/><rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M820 0H1040L1200 150V360H1050L820 130V0Z" fill="#172554" fill-opacity=".20"/>
+  <path d="M890 0L1200 310M970 0L1200 230M1050 0L1200 150" stroke="#93C5FD" stroke-opacity=".13"/>
+  <rect x="72" y="62" width="44" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="72" y="157" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="750" letter-spacing="-3">SYNTX</text>
+  <text x="76" y="205" fill="#C7D2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="2.2">FULL-STACK DEVELOPER</text>
+  <text x="76" y="260" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Founder of VibeTwist · Building digital products</text>
+  <circle cx="1090" cy="180" r="72" stroke="url(#accent)" stroke-opacity=".7" stroke-width="1.5"/><circle cx="1090" cy="180" r="52" stroke="#93C5FD" stroke-opacity=".22"/>
+  <path d="M1062 180H1118M1090 152V208" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/><circle cx="1090" cy="180" r="7" fill="#67E8F9"/>
+  <text x="76" y="322" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="3">ENGINEERING · DESIGN · EXPERIMENTATION</text>
+</svg>
