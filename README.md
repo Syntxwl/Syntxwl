@@ -1,103 +1,145 @@
 <div align="center">
 
-<img src="assets/syntx-banner.svg" alt="Syntx — Full-Stack Developer" width="100%" />
+<img src="assets/syntx-banner.svg" width="100%" alt="Syntx — Full-Stack Developer" />
 
 <br/>
 
-### Full-Stack Developer · Founder of [VibeTwist](https://vibetwist.ru)
-
-Building digital products, modern web applications, and thoughtful user experiences.
+<a href="https://github.com/Syntxwl">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=620&lines=FULL-STACK+DEVELOPER;FOUNDER+OF+VIBETWIST;BUILDING+DIGITAL+PRODUCTS;ENGINEERING+%C2%B7+DESIGN+%C2%B7+EXPERIMENTATION" alt="Animated introduction" />
+</a>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-vibetwist.ru-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vibetwist.ru)
-[![GitHub](https://img.shields.io/badge/GitHub-neko1375580-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neko1375580)
+<a href="https://vibetwist.ru">
+  <img src="https://img.shields.io/badge/VibeTwist-Visit%20website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="VibeTwist website" />
+</a>
+<a href="https://github.com/Syntxwl?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-Explore%20repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" />
+</a>
+
+<br/><br/>
+
+[About](#about) · [Featured project](#featured-project) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity) · [Connect](#connect)
 
 </div>
 
 ---
 
-## 01 / About
+## About
 
-I enjoy turning ideas into real products through engineering, design, and experimentation.
+I'm **Syntx**, a full-stack developer and the founder of **VibeTwist**.
 
-My focus is building useful applications with clean interfaces, reliable foundations, and attention to detail — from the first concept to deployment.
+I enjoy turning ideas into real products through engineering, design, and experimentation. I care about clean interfaces, thoughtful details, reliable foundations, and the complete journey from concept to deployment.
 
-- **Currently building:** [VibeTwist](https://vibetwist.ru)
-- **Interested in:** full-stack development, product engineering, UI/UX, and application performance
-- **Approach:** build thoughtfully, iterate continuously, and keep learning
+- Currently building **[VibeTwist](https://vibetwist.ru)**.
+- Exploring full-stack engineering, product development, and UI/UX.
+- Interested in responsive interfaces, application architecture, and performance.
+- Always learning, testing ideas, and building.
 
 ---
 
-## 02 / Featured project
+## Featured project
 
 <div align="center">
 
-### [VibeTwist ↗](https://vibetwist.ru)
+<a href="https://vibetwist.ru">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:172554,100:0B1020&height=150&section=header&text=VIBETWIST&fontSize=42&fontColor=EAF2FF&fontAlignY=43&desc=Social%20platform%20%7C%20Discover%20%7C%20Create%20%7C%20Connect&descSize=13&descAlignY=70" width="100%" alt="VibeTwist project banner" />
+</a>
 
 **A social platform focused on sharing content and connecting people.**
 
-[![Explore VibeTwist](https://img.shields.io/badge/Explore-VibeTwist-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vibetwist.ru)
+<a href="https://vibetwist.ru">Explore VibeTwist ↗</a>
 
 </div>
 
 ---
 
-## 03 / Tech stack
+## Tech stack
 
 <div align="center">
 
-**FRONTEND**
+### Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Vite](https://img.shields.io/badge/Vite-20232A?style=for-the-badge&logo=vite&logoColor=646CFF)
-![HTML5](https://img.shields.io/badge/HTML5-20232A?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-20232A?style=for-the-badge&logo=css3&logoColor=1572B6)
+<img src="https://skillicons.dev/icons?i=react,ts,js,vite,html,css&theme=dark" alt="Frontend technologies" />
 
-<br/>
+### Backend & infrastructure
 
-**BACKEND & INFRASTRUCTURE**
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,vercel&theme=dark" alt="Backend and infrastructure technologies" />
 
-![Supabase](https://img.shields.io/badge/Supabase-20232A?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-20232A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Node.js](https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Vercel](https://img.shields.io/badge/Vercel-20232A?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+### Tools
 
-<br/>
-
-**TOOLS**
-
-![Git](https://img.shields.io/badge/Git-20232A?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-20232A?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-20232A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Figma](https://img.shields.io/badge/Figma-20232A?style=for-the-badge&logo=figma&logoColor=F24E1E)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Development tools" />
 
 </div>
 
 ---
 
-## 04 / Current focus
+## GitHub activity
 
-| Area | Focus |
-|---|---|
-| Product development | Building and improving VibeTwist |
-| Frontend engineering | React, TypeScript, reusable interfaces |
-| Backend foundations | Supabase, PostgreSQL, application architecture |
+<div align="center">
+
+<a href="https://github.com/Syntxwl">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Syntxwl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=60A5FA&text_color=C9D1D9&ring_color=67E8F9" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/Syntxwl">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syntxwl&layout=compact&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" alt="Most used languages" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Syntxwl">
+  <img src="https://streak-stats.demolab.com?user=Syntxwl&theme=transparent&hide_border=true&ring=67E8F9&fire=60A5FA&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+</a>
+
+<br/>
+
+<a href="https://github.com/Syntxwl">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Syntxwl&bg_color=0D1117&color=C9D1D9&line=60A5FA&point=67E8F9&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</a>
+
+</div>
+
+---
+
+## Contribution animation
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Syntxwl/Syntxwl/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+
+</div>
+
+---
+
+## Current focus
+
+| Focus | What I'm working on |
+|:--|:--|
+| Product engineering | Building and improving VibeTwist |
+| Frontend | React, TypeScript, responsive interfaces |
+| Backend | Supabase, PostgreSQL, application architecture |
 | UI/UX | Clear interaction patterns and polished details |
-| Performance | Reliable, responsive web experiences |
+| Performance | Reliable and efficient web experiences |
 
 ---
 
-## 05 / Connect
+## Connect
 
 <div align="center">
 
-[**vibetwist.ru**](https://vibetwist.ru) · [**GitHub**](https://github.com/neko1375580)
+<a href="https://vibetwist.ru">
+  <img src="https://img.shields.io/badge/Website-vibetwist.ru-0D1117?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Website" />
+</a>
+<a href="https://github.com/Syntxwl">
+  <img src="https://img.shields.io/badge/GitHub-Syntxwl-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-<br/>
+<br/><br/>
 
 *Building things that matter.*
 
+</div>
+
+<div align="center">
+  <sub>Designed with intention · Built with curiosity</sub>
 </div>
