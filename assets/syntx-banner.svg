@@ -1,35 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">SYNTX — Full-stack developer and founder of VibeTwist</title>
-  <desc id="desc">A restrained black and graphite portfolio banner with a custom S mark and cyan details.</desc>
+  <title id="title">SYNTX — Full-Stack Developer · Founder of VibeTwist</title>
+  <desc id="desc">Minimal black and graphite developer banner with a luminous custom S mark and restrained cyan details.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#080A0D"/><stop offset=".58" stop-color="#10151B"/><stop offset="1" stop-color="#080B10"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="70" y1="40" x2="1100" y2="320" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#67E8F9"/><stop offset="1" stop-color="#38BDF8"/>
-    </linearGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" fill="none" stroke="#94A3B8" stroke-opacity=".055"/>
-    </pattern>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(300 0 0 210 1030 150)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0891B2" stop-opacity=".16"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#07090C"/><stop offset=".55" stop-color="#11161C"/><stop offset="1" stop-color="#080B0F"/></linearGradient>
+    <linearGradient id="cyan" x1="70" y1="40" x2="1100" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#94A3B8" stroke-opacity=".055"/></pattern>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(270 0 0 200 990 170)" gradientUnits="userSpaceOnUse"><stop stop-color="#0E7490" stop-opacity=".18"/><stop offset="1" stop-color="#0E7490" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
-  <path d="M0 300H1200" stroke="#64748B" stroke-opacity=".18"/>
-  <path d="M790 0L1150 360M930 0L1200 270" stroke="#94A3B8" stroke-opacity=".08"/>
-  <rect x="76" y="68" width="38" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="76" y="174" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="92" font-weight="760" letter-spacing="-5">SYNTX</text>
-  <text x="82" y="220" fill="#D1D5DB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="3">FULL-STACK DEVELOPER  /  FOUNDER OF VIBETWIST</text>
-  <text x="82" y="266" fill="#9CA3AF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Building digital products with care for engineering, design and detail.</text>
-  <text x="82" y="330" fill="#6B7280" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="2.4">DEVELOPMENT  ·  PRODUCT  ·  DESIGN</text>
-  <g transform="translate(980 176)">
-    <circle r="105" fill="#0B1118" fill-opacity=".4" stroke="#67E8F9" stroke-opacity=".26"/>
-    <circle r="78" fill="none" stroke="#94A3B8" stroke-opacity=".16"/>
-    <path d="M-43 -27C-24 -53 29 -50 43 -27C54 -8 30 1 4 7C-23 13 -48 24 -38 42C-24 65 25 57 43 34" fill="none" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
-    <path d="M-57 0H-88M57 0H88M0 -88V-57M0 57V88" stroke="url(#accent)" stroke-opacity=".5" stroke-width="1.5"/>
-    <circle r="4" fill="#67E8F9"/>
-  </g>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/><rect width="1200" height="360" rx="22" fill="url(#glow)"/>
+  <path d="M0 302H1200" stroke="#94A3B8" stroke-opacity=".15"/><path d="M780 0L1140 360M920 0L1200 280" stroke="#CBD5E1" stroke-opacity=".07"/>
+  <rect x="76" y="64" width="38" height="3" rx="1.5" fill="url(#cyan)"/>
+  <text x="76" y="174" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="94" font-weight="760" letter-spacing="-5">SYNTX</text>
+  <text x="82" y="220" fill="#D1D5DB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="2.8">FULL-STACK DEVELOPER  ·  FOUNDER OF VIBETWIST</text>
+  <text x="82" y="264" fill="#9CA3AF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Building thoughtful digital products.</text>
+  <text x="82" y="330" fill="#6B7280" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="2.3">DESIGN  ·  ENGINEERING  ·  EXPERIMENTATION</text>
+  <g transform="translate(990 170)"><circle r="105" fill="#0B1118" fill-opacity=".4" stroke="#67E8F9" stroke-opacity=".24"/><circle r="78" fill="none" stroke="#94A3B8" stroke-opacity=".16"/><path d="M-43 -27C-24 -53 29 -50 43 -27C54 -8 30 1 4 7C-23 13 -48 24 -38 42C-24 65 25 57 43 34" fill="none" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/><path d="M-57 0H-88M57 0H88M0 -88V-57M0 57V88" stroke="url(#cyan)" stroke-opacity=".5" stroke-width="1.5"/><circle r="4" fill="#67E8F9"/></g>
 </svg>
