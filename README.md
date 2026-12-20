@@ -2,6 +2,10 @@
 
 <img src="assets/syntx-banner.svg" width="100%" alt="Syntx — Full-Stack Developer" />
 
+<br/><br/>
+
+<img src="https://github.com/Syntxwl.png" width="112" alt="Syntx profile photo" />
+
 <br/>
 
 <a href="https://github.com/Syntxwl">
@@ -77,6 +81,10 @@ I enjoy turning ideas into real products through engineering, design, and experi
 ## GitHub activity
 
 <div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Syntxwl&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub achievement trophies" />
+
+<br/>
 
 <a href="https://github.com/Syntxwl">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Syntxwl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=60A5FA&text_color=C9D1D9&ring_color=67E8F9" alt="GitHub statistics" />
